@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Data/runtime
+data/
+*.log
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.local

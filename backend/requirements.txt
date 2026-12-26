@@ -1,0 +1,17 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+numpy==2.2.3
+scipy==1.15.2
+librosa==0.10.2.post1
+soundfile==0.13.1
+pydantic==2.10.6
+pydantic-settings==2.7.1
+aiofiles==24.1.0
+moviepy==1.0.3
+imageio-ffmpeg==0.5.1
+demucs==4.0.1
+torch==2.6.0
+torchaudio==2.6.0
+websockets==14.2
+pillow==11.1.0
